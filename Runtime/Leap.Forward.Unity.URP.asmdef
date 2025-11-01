@@ -1,0 +1,19 @@
+{
+    "name": "Leap.Forward.Unity.URP",
+    "rootNamespace": "Leap.Forward",
+    "references": [
+        "VContainer",
+        "UniTask",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

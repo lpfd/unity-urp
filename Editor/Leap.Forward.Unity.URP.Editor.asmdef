@@ -1,0 +1,22 @@
+{
+    "name": "Leap.Forward.Unity.URP.Editor",
+    "rootNamespace": "Leap.Forward",
+    "references": [
+        "VContainer",
+        "UniTask",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Leap.Forward.Unity.URP"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
